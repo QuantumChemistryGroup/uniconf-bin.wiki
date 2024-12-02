@@ -1,4 +1,8 @@
 ### Test case: planar conformers of glycine
+![GLY](https://github.com/user-attachments/assets/6d745ff3-08a6-47dd-93e1-a463cd3bf94b)
+
+
+
 ```/path/to/program/uniconf m1_00_GLY-uni.inp```
 where m1_00_GLY-uni.inp is 
 ```$BOND
