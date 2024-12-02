@@ -1,5 +1,6 @@
 ### Test case: planar conformers of glycine
 ![GLY](https://github.com/user-attachments/assets/139fd20f-58ff-4df5-bf05-f04c5ebfd619)
+
 ```/path/to/program/uniconf m1_00_GLY-uni.inp```
 where m1_00_GLY-uni.inp is 
 ```$BOND
@@ -8,12 +9,8 @@ where m1_00_GLY-uni.inp is
 1 3 180 180 0 
 $END
 $ALGO
-ALGO=CONF CONNECT=WRITE library=nlopt optloc=nlopt_ln_sbplx 
-MAXDISTDIff=0.1 EDIFF=0.1 DIST=1.35 RMSD=0.1 MAXCLUST=100000 population=0
-HB1=6.71 HB2=3.55 HB3=0.75 HCHRG=0.25 OCHRG=-0.5 KEL=1.0 KVW=1.0 KGD=0 TESTSIZE=1e-3
-STRATEGY=1 SCALE=0.84 CLUSTERPROPERTY1=IXX SORT=d2
-MK=0 ITER1=300 KMEANS=-1  MAXCONF=100000000 COM=0
-ITER2=33000 KMEANS1=-1 MAXCONFPRINT=55000 
+ALGO=CONF CONNECT=WRITE 
+MK=0 ITER1=1 ITER2=1  
 $END
 $MOLECULE
   C  0.489539550 -0.137286825  0.000000000
@@ -28,15 +25,5 @@ $MOLECULE
   H -0.587142605  1.473033075 -0.866245499
 $END
 $CHARGE
-    0.597023 
-   -0.555619 
-   -0.666597 
-    0.471514 
-    0.311935 
-   0.0376145 
-   -0.950567 
-   0.3585405 
-   0.3585405 
-   0.0376145 
 $END
 ```
