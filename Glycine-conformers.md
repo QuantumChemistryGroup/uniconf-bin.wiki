@@ -1,4 +1,5 @@
-### Test case: planar conformers of glycine
+### Test case: Planar conformers of glycine
+(systematic search, no clashes removed)
 ![GLY](https://github.com/user-attachments/assets/139fd20f-58ff-4df5-bf05-f04c5ebfd619)
 
 ```/path/to/program/uniconf m1_00_GLY-uni.inp```
@@ -27,3 +28,10 @@ $END
 $CHARGE
 $END
 ```
+### Explanations of keywords:
+- Bonds to be rotated are 1 - 5, 5 - 7, 1 - 3
+- Each bond is rotated STRICTLY by 180 deg, no further variation in angle is allowed 
+- ALGO=conf : conformer generation mode
+- CONNECT=WRITE : connectivity file (*bond) is written, connectivity is defined automatically
+- MK=0 : systematic conformational search
+- ITER1=1 ITER2=1 : after generation, only 1 iteration is allowed, i.e. rigid generation
