@@ -4,7 +4,8 @@
 
 ```/path/to/program/uniconf m1_00_GLY-uni.inp```
 where m1_00_GLY-uni.inp is 
-```$BOND
+```
+$BOND
 1 5 180 180 0
 5 7 180 180 0
 1 3 180 180 0 
