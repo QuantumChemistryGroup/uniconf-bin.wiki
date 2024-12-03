@@ -2,7 +2,7 @@
 (systematic search, no clashes removed)
 ![GLY](https://github.com/user-attachments/assets/139fd20f-58ff-4df5-bf05-f04c5ebfd619)
 
-```/path/to/program/uniconf m1_00_GLY-uni.inp```
+```/path/to/program/uniconf m1_00_gly.inp```
 where m1_00_GLY-uni.inp is 
 ```
 $BOND
@@ -36,6 +36,7 @@ $END
 - CONNECT=WRITE : connectivity file (*bond) is written, connectivity is defined automatically
 - MK=0 : systematic conformational search
 - ITER1=1 ITER2=1 : after generation, only 1 iteration is allowed, i.e. rigid generation
+- No charges are given
 
-### See 
+### The results are printed in file: 
 [Wiki/m1_00_glyMM.xyz](https://github.com/QuantumChemistryGroup/uniconf-bin/blob/33745cc54811253fa45ed3843ee3d35551740c59/Wiki/m1_00_glyMM.xyz)
