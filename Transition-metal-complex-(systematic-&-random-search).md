@@ -168,16 +168,12 @@ $END
 $CHARGE
 $END
 ```
-### Explanations of keywords:
-- Bonds to be rotated are 1 - 2, etc.
-- Bond 1 - 2 is rotated by 60 deg (starting from 0), max angle is 300 deg, allowed variation is +/-30 deg  
-- ALGO=conf : conformer generation mode
-- CONNECT=WRITE : connectivity file (*bond) is written, connectivity is defined automatically
-- MK=0 : systematic conformational search
-- DIST=1.5 : upon generation all conformers that contain the non-bonded distance shorter than 1.5 A are removed
-- ITER1=1 ITER2=1 : after generation, only 1 iteration is allowed, i.e. rigid generation
-- MAXCONF=10000 : after ITER1 procedure, i.e. here after systematic generation, maximum 10 000 conformers are stored
-- MAXCONFPRINT=10000 : after ITER2 procedure, maximum 10 000 conformers are printed to file
-- No charges are provided
+### Explanations of additional keywords:
+- STRATEGY=1 : After ITER2 additional (second) clustering is done, the results are printed
+- MAXCONF=3000 KMEANS=300 : After ITER1 all conformers are sorted based on their energies, and the first 3000 are taken 
+and send to clustering with the number of clusters NCLUST=300. The most stable structure of each cluster is then passed to ITER2.
+- ITER2=1000 : each structure at ITER2 is optimized in the UFF-like potential with the number of steps of 1000
+- KMEANS1=35 : all optimized after ITER2 structures are clustered again with NCLUST = 35
+- MAXCONFPRINT=10 : 10 most stable structures are printed to file.
 #### The results are printed to file: 
 https://github.com/QuantumChemistryGroup/uniconf-bin/blob/f9887ddf0426ced75d13374699b97fcaeddc44e4/Wiki/m1_00_yidhax_CLUSTMM.xyz
