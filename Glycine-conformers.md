@@ -36,3 +36,6 @@ $END
 - CONNECT=WRITE : connectivity file (*bond) is written, connectivity is defined automatically
 - MK=0 : systematic conformational search
 - ITER1=1 ITER2=1 : after generation, only 1 iteration is allowed, i.e. rigid generation
+
+### See 
+Wiki/m1_00_glyMM.xyz
