@@ -177,7 +177,7 @@ $CHARGE
 $END
 ```
 ### Explanations of keywords:
-- Rotatable bonds in separate DEC are specified
+- Rotatable bonds in separate DEC fragments are specified
 - For all other keywords see Na+(H2O)6 example
 
 #### The results are printed to file: 
