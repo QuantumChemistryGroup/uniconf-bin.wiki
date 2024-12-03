@@ -38,4 +38,4 @@ $END
 - ITER1=1 ITER2=1 : after generation, only 1 iteration is allowed, i.e. rigid generation
 
 ### See 
-Wiki/m1_00_glyMM.xyz
+[Wiki/m1_00_glyMM.xyz](https://github.com/QuantumChemistryGroup/uniconf-bin/blob/33745cc54811253fa45ed3843ee3d35551740c59/Wiki/m1_00_glyMM.xyz)
