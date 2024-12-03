@@ -77,3 +77,16 @@ $END
 $CHARGE
 $END
 ```
+### Explanations of keywords:
+- Bonds to be rotated are 1 - 2, etc.
+- Bond 1 - 2 is rotated by 60 deg (starting from 0), max angle is 300 deg, allowed variation is +/-30 deg  
+- ALGO=conf : conformer generation mode
+- CONNECT=WRITE : connectivity file (*bond) is written, connectivity is defined automatically
+- MK=0 : systematic conformational search
+- DIST=1.5 : upon generation all conformers that contain the non-bonded distance shorter than 1.5 A are removed
+- ITER1=1 ITER2=1 : after generation, only 1 iteration is allowed, i.e. rigid generation
+- MAXCONF=10000 : after ITER1 procedure, i.e. here after systematic generation, maximum 10 000 conformers are stored
+- MAXCONFPRINT=10000 : after ITER2 procedure, maximum 10 000 conformers are printed to file
+- No charges are provided
+#### The results are printed to file: 
+https://github.com/QuantumChemistryGroup/uniconf-bin/blob/4694ba4541502365048e6f6334938435d79d63d4/Wiki/m1_00_yidhaxMM.xyz
