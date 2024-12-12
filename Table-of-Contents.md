@@ -15,3 +15,6 @@ https://github.com/QuantumChemistryGroup/uniconf-bin/wiki/Sodium-ion-%E2%80%90-w
 
 #### Lithium ion - diethyl carbonate clusters
 https://github.com/QuantumChemistryGroup/uniconf-bin/wiki/Lithium-ion-%E2%80%90-(diethyl-carbonate)-4-conformers
+
+#### Preserving square planar Pd( 2) coordination
+https://github.com/QuantumChemistryGroup/uniconf-bin/wiki/Preserving-square-planar-Pd(-2)-coordination
